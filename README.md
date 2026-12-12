@@ -1,12 +1,17 @@
 # Ecommerce Performance & Promotion Review
 
-Power BI report showing how a European online retailer grew in 2025 and which promotions to keep, fix or cut.
+Power BI report showing how a EU Ecommerce grew in 2025 and which promotions to keep, fix or cut.
 
-![Data model: one order-line fact table and nine dimensions](assets/data-model.png)
+The data comes from a European ecommerce challenge dataset: more than 9,000 order lines from 2024 to 2025, the data connects transactions with products, customers, geographic markets, promotions, sales channels, fulfillment providers, return reasons, and customer lifecycle stages.
+
+The dataset follows the complete path from gross sales to contribution margin. It includes discounts, refunds, shipping revenue, product costs, outbound and return shipping costs, fulfillment costs, payment fees, allocated marketing costs, return processing costs, lost sales value, and return losses.
+
+## Data Schema
+
+![Data model: 1 order-line fact table & 9 dimensions]<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
+)
 
 ## Project Background
-
-The data comes from a European ecommerce challenge dataset: more than 9,000 order lines from 2024 to 2025, linked to products, customers, markets, promotions, sales channels, fulfilment providers, return reasons and customer lifecycle stages.
 
 - **Company:** a mid-sized online retailer selling across five categories (Electronics, Sports & Outdoors, Beauty, Fashion, Home & Living).
 - **Stakeholder:** the Marketing team, who plan the promotion calendar.
@@ -25,7 +30,7 @@ The data comes from a European ecommerce challenge dataset: more than 9,000 orde
 
 ## Dataset Description
 
-- **Source:** [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026): one Excel workbook with 11 sheets, including a 55-row data dictionary.
+- **Source:** [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026): 1 Excel workbook with 11 sheets, including a 55-row data dictionary.
 - **Period:** orders from 1 Jan 2024 to 31 Dec 2025; shipping, delivery and return dates run into January 2026.
 - **Size:**
   - 9,109 order lines
@@ -37,7 +42,7 @@ The data comes from a European ecommerce challenge dataset: more than 9,000 orde
 - **Grain:** one row = one product line on one order.
 - **Key fields:** date, product, customer, promotion, channel and fulfilment keys; quantities ordered, fulfilled and returned; list price, discount %, net sales, cost lines (product, shipping, fulfilment, payment, marketing, returns), contribution margin, and an `IsPromoted` flag.
 
-Full column list: [Data Catalog](docs/data_catalog.md).
+Full column list: [Data Catalog](data_catalog.md).
 
 | Data-quality issue | What I found | How I handled it |
 |---|---|---|
@@ -54,7 +59,7 @@ Full column list: [Data Catalog](docs/data_catalog.md).
 3. **Model:** related every dimension to the fact table on its key, with the date table on `OrderDateKey`.
 4. **Measure:** built the base measures, then the gap vs baseline and lifetime margin per acquired customer.
 5. **Decide:** first ranked campaigns by CM %. That flagged Welcome 15% for a cut, which would starve acquisition, so I added lifetime margin and wrote explicit Keep/Fix/Cut rules with a −3 point threshold.
-6. **Design:** prototyped the Promotion page as an HTML mock-up to agree the layout, then built both pages in Power BI and published to Power BI Service.
+
 
 ## Analysis & Insights
 
@@ -64,14 +69,17 @@ Full column list: [Data Catalog](docs/data_catalog.md).
 - Contribution margin €85.6K (+104%): margin grew faster than sales.
 - AOV flat (+2%): growth came from more orders, not bigger baskets.
 
-![Business Performance KPI cards](assets/business-performance-kpis.png)
+![Business Performance KPI cards](<img width="997" height="119" alt="Screenshot 2026-12-12 at 21 34 34" src="https://github.com/user-attachments/assets/1f487216-527e-40b9-909b-4192c45f9032" />)
+
+
+)
 
 ### 2. Growth was broad, led by Electronics
 
 - Sales +€167.8K: Electronics +€52.4K, Sports & Outdoors +€33.0K, Beauty +€29.1K, Fashion +€27.7K, Home & Living +€25.6K.
 - Full-price orders grew most (+767); only Welcome 15% lost orders (−17).
 
-![Net sales bridge 2024 to 2025](assets/sales-bridge.png)
+![Net sales bridge 2024 to 2025](<img width="435" height="218" alt="Screenshot 2026-12-12 at 21 35 57" src="https://github.com/user-attachments/assets/464ee571-edc2-4f83-954a-daef341ad91b" />)
 
 ### 3. Four campaigns lose margin
 
@@ -94,14 +102,16 @@ Full column list: [Data Catalog](docs/data_catalog.md).
 - Clearance: negative margin and lowest lifetime margin per customer (€31).
 - Weekend Flash: biggest single opportunity (€3.4K/yr).
 
-![Promotion page: margin gap scatter and Keep/Fix/Cut table](assets/promotion-verdicts.png)
+![Promotion page: margin gap scatter and Keep/Fix/Cut table](<img width="543" height="444" alt="Screenshot 2026-12-12 at 21 36 36" src="https://github.com/user-attachments/assets/993a862f-3306-4047-8bef-b235cbaf1a90" />
+)
 
 ### 4. Every segment relies on promotions
 
 - Promo order share: Deal Seeker 89.8%, VIP 80.6%, At Risk 78.6%, New 77.7%, Growth 75.8%, Loyal 73.7%.
 - Even VIP and Loyal customers buy mostly on promotion, so cuts must be targeted, not blanket.
 
-![Promo order share by segment](assets/promo-share-by-segment.png)
+![Promo order share by segment](<img width="441" height="219" alt="Screenshot 2026-12-12 at 21 36 49" src="https://github.com/user-attachments/assets/ef3ea01c-2b65-425b-8139-2c5be760b610" />)
+)
 
 ### 5. €8.9K/yr can be won back
 
