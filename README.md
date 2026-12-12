@@ -1,17 +1,17 @@
-# Ecommerce Performance & Promotion Review
+# Ecommerce Performance & Promotion Analysis
 
 Power BI report showing how a European online retailer grew in 2025 and which promotions to keep, fix or cut.
 
-![Data model: one order-line fact table and nine dimensions](assets/data-model.png)
+<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/2391227b-da98-4f97-ab3f-d953b7bd6c7a" />
 
 ## Project Background
 
-The data comes from a European ecommerce challenge dataset: more than 9,000 order lines from 2024 to 2025, linked to products, customers, markets, promotions, sales channels, fulfilment providers, return reasons and customer lifecycle stages.
+The data comes from a European ecommerce challenge dataset: more than 9,000 order lines from 2024 to 2025, The data connects transactions with products, customers, geographic markets, promotions, sales channels, fulfillment providers, return reasons, and customer lifecycle stages.
 
 - **Company:** a mid-sized online retailer selling across five categories (Electronics, Sports & Outdoors, Beauty, Fashion, Home & Living).
 - **Stakeholder:** the Marketing team, who plan the promotion calendar.
 - **Business problem:** the team needs an overview of business performance and to know whether its promotions are working: which to keep, fix or cut, and how much margin the fixes would recover.
-- **My role:** data analyst. I scoped the questions, modelled the data, wrote the DAX, designed the report and wrote the recommendations.
+- **My role:** Data Analyst. I scoped the questions, modelled the data, wrote the DAX, designed the report and wrote the recommendations.
 
 ## Business Questions
 
