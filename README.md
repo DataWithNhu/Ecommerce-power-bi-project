@@ -25,7 +25,7 @@ The data comes from a European ecommerce challenge dataset: more than 9,000 orde
 
 ## Dataset Description
 
-- **Source:** [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026): one Excel workbook with 11 sheets, including a 55-row data dictionary.
+- **Source:** [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026?_gl=1*1wp34qm*_up*MQ..*_ga*MTk2NjgyMjg2MS4xNzk2OTA2MjU2*_ga_4XDGB09EGV*czE3OTY5MDYyNTUkbzEkZzEkdDE3OTY5MDYyODIkajMzJGwwJGgw): one Excel workbook with 11 sheets, including a 55-row data dictionary.
 - **Period:** orders from 1 Jan 2024 to 31 Dec 2025; shipping, delivery and return dates run into January 2026.
 - **Size:** 1 fact table and 9 dimension tables: 9,109 order lines, 5,873 orders, 2,200 customers, 60 products, 9 campaigns plus a no-promotion baseline, 24 cities.
 - **Grain:** one row = one product line on one order.
