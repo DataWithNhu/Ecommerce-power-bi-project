@@ -2,7 +2,7 @@
 
 Power BI report showing how a EU Ecommerce grew in 2025 and which promotions to keep, fix or cut.
 
-The data comes from a European ecommerce challenge dataset: more than 9,000 order lines from 2024 to 2025, the data connects transactions with products, customers, geographic markets, promotions, sales channels, fulfillment providers, return reasons, and customer lifecycle stages.
+The data comes from a European ecommerce challenge dataset [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026): more than 9,000 order lines from 2024 to 2025, the data connects transactions with products, customers, geographic markets, promotions, sales channels, fulfillment providers, return reasons, and customer lifecycle stages.
 
 The dataset follows the complete path from gross sales to contribution margin. It includes discounts, refunds, shipping revenue, product costs, outbound and return shipping costs, fulfillment costs, payment fees, allocated marketing costs, return processing costs, lost sales value, and return losses.
 
@@ -31,7 +31,7 @@ Data model: 1 order-line fact table & 9 dimensions
 
 ## Dataset Description
 
-- **Source:** [ZoomCharts Power BI Challenge, September 2026](https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/zoomcharts-power-bi-challenge-september-2026): 1 Excel workbook with 11 sheets, including a 55-row data dictionary.
+- **Source:** 1 Excel workbook with 11 sheets, including a 55-row data dictionary.
 - **Period:** orders from 1 Jan 2024 to 31 Dec 2025; shipping, delivery and return dates run into January 2026.
 - **Size:**
   - 9,109 order lines
