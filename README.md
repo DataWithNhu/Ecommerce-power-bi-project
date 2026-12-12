@@ -8,7 +8,8 @@ The dataset follows the complete path from gross sales to contribution margin. I
 
 ## Data Schema
 
-![Data model: 1 order-line fact table & 9 dimensions]<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
+Data model: 1 order-line fact table & 9 dimensions
+(<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
 )
 
 ## Project Background
