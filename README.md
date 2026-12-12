@@ -31,7 +31,7 @@ The data comes from a European ecommerce challenge dataset: more than 9,000 orde
 - **Grain:** one row = one product line on one order.
 - **Key fields:** date, product, customer, promotion, channel and fulfilment keys; quantities ordered, fulfilled and returned; list price, discount %, net sales, cost lines (product, shipping, fulfilment, payment, marketing, returns), contribution margin, and an `IsPromoted` flag.
 
-Full column list: [Data Catalog](docs/data_catalog.md).
+Full column list: [Data Catalog](data_catalog.md).
 
 | Data-quality issue | What I found | How I handled it |
 |---|---|---|
@@ -40,22 +40,6 @@ Full column list: [Data Catalog](docs/data_catalog.md).
 | Missing loyalty tier | 1,166 of 2,200 customers | Treated as "No tier" rather than dropping customers. |
 | No-promotion row | `DiscountType` blank for the baseline campaign | Kept as the baseline every campaign is compared against. |
 | Duplicates | None in any table | No action. |
-
-## Data Architecture
-
-A star schema (diagram at the top): 1 order-line fact table (`tblFactOrderLine`) and 9 dimensions, each joined one-to-many on its key.
-
-| Foreign key in tblFactOrderLine | Dimension table | Primary key |
-|---|---|---|
-| OrderDateKey | tblDimDate | DateKey |
-| ProductKey | tblDimProduct | ProductKey |
-| CustomerKey | tblDimCustomer | CustomerKey |
-| PromotionKey | tblDimPromotion | PromotionKey |
-| GeographyKey | tblDimGeography | GeographyKey |
-| SalesChannelKey | tblDimSalesChannel | SalesChannelKey |
-| FulfillmentKey | tblDimFulfillment | FulfillmentKey |
-| ReturnReasonKey | tblDimReturnReason | ReturnReasonKey |
-| CohortAgeKey | tblDimCohortAge | CohortAgeKey |
 
 ### Key DAX
 
