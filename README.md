@@ -115,7 +115,7 @@ Full column list: [Data Catalog](data_catalog.md).
 - Promo order share: Deal Seeker 89.8%, VIP 80.6%, At Risk 78.6%, New 77.7%, Growth 75.8%, Loyal 73.7%.
 - Even VIP and Loyal customers buy mostly on promotion, so cuts must be targeted, not blanket.
 
-<img width="535" height="263" alt="promo-share-by-segment" src="https://github.com/user-attachments/assets/cebd634d-04f3-48ed-919d-2b59a5b94358" />
+<img width="524" height="249" alt="promo-share-by-segment" src="https://github.com/user-attachments/assets/40c9af78-e899-4ea4-a0cb-1cedf6f6f477" />
 
 
 ### 5. €8.9K/yr can be won back
