@@ -76,8 +76,6 @@ Full column list: [Data Catalog](data_catalog.md).
 ![Business Performance KPI cards](<img width="997" height="119" alt="Screenshot 2026-12-12 at 21 34 34" src="https://github.com/user-attachments/assets/1f487216-527e-40b9-909b-4192c45f9032" />)
 
 
-)
-
 ### 2. Growth was broad, led by Electronics
 
 - Sales +€167.8K: Electronics +€52.4K, Sports & Outdoors +€33.0K, Beauty +€29.1K, Fashion +€27.7K, Home & Living +€25.6K.
@@ -106,8 +104,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Clearance: negative margin and lowest lifetime margin per customer (€31).
 - Weekend Flash: biggest single opportunity (€3.4K/yr).
 
-![Promotion page: margin gap scatter and Keep/Fix/Cut table](<img width="543" height="444" alt="Screenshot 2026-12-12 at 21 36 36" src="https://github.com/user-attachments/assets/993a862f-3306-4047-8bef-b235cbaf1a90" />
-)
+![Promotion page: margin gap scatter and Keep/Fix/Cut table](<img width="543" height="444" alt="Screenshot 2026-12-12 at 21 36 36" src="https://github.com/user-attachments/assets/993a862f-3306-4047-8bef-b235cbaf1a90" />)
+
 
 ### 4. Every segment relies on promotions
 
@@ -115,7 +113,6 @@ Full column list: [Data Catalog](data_catalog.md).
 - Even VIP and Loyal customers buy mostly on promotion, so cuts must be targeted, not blanket.
 
 ![Promo order share by segment](<img width="441" height="219" alt="Screenshot 2026-12-12 at 21 36 49" src="https://github.com/user-attachments/assets/ef3ea01c-2b65-425b-8139-2c5be760b610" />)
-)
 
 ### 5. €8.9K/yr can be won back
 
