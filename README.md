@@ -26,7 +26,10 @@ The dataset follows the complete path from gross sales to contribution margin. I
 
 ## Power BI Dashboard
 
-<img width="1100" height="619" alt="Ecommerce_dashboard_small" src="https://github.com/user-attachments/assets/da0f1925-fff0-40ac-b5db-2532621f0b77" />
+<img width="1100" height="619" alt="Ecommerce_dashboard_part1" src="https://github.com/user-attachments/assets/1121df51-774d-4475-9686-c2740bfd33df" />
+
+<img width="1100" height="619" alt="Ecommerce_dashboard_part2" src="https://github.com/user-attachments/assets/50ce8b76-a5bb-45fd-a279-25297815a93c" />
+
 
 ## Dataset Description
 
