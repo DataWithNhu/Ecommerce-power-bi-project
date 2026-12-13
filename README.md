@@ -73,9 +73,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Contribution margin €85.6K (+104%): margin grew faster than sales.
 - AOV flat (+2%): growth came from more orders, not bigger baskets.
 
-![Business Performance KPI cards](<img width="1195" height="130" alt="business-performance-kpis" src="https://github.com/user-attachments/assets/e6007883-6777-4273-85af-8dcb944b0855" />
+<img width="1195" height="130" alt="business-performance-kpis" src="https://github.com/user-attachments/assets/e6007883-6777-4273-85af-8dcb944b0855" />
 
-)
 
 
 ### 2. Growth was broad, led by Electronics
@@ -83,8 +82,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Sales +€167.8K: Electronics +€52.4K, Sports & Outdoors +€33.0K, Beauty +€29.1K, Fashion +€27.7K, Home & Living +€25.6K.
 - Full-price orders grew most (+767); only Welcome 15% lost orders (−17).
 
-![Net sales bridge 2024 to 2025](<img width="643" height="261" alt="net-sales-cm-trend" src="https://github.com/user-attachments/assets/74d11b31-ec4d-475d-b41e-040c4350464c" />
-)
+<img width="643" height="261" alt="net-sales-cm-trend" src="https://github.com/user-attachments/assets/f4d8ca64-7b5f-47d6-9e11-20bd45fe4ca3" />
+
 
 ### 3. Four campaigns lose margin
 
@@ -107,8 +106,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Clearance: negative margin and lowest lifetime margin per customer (€31).
 - Weekend Flash: biggest single opportunity (€3.4K/yr).
 
-![Promotion page: margin gap scatter and Keep/Fix/Cut table](<img width="655" height="527" alt="promotion-verdicts" src="https://github.com/user-attachments/assets/8d28aa5e-51e3-417a-a96f-d6f1be606dbe" />
-)
+<img width="655" height="527" alt="promotion-verdicts" src="https://github.com/user-attachments/assets/36357a5a-eddb-4aaf-bae5-9d9c418b164a" />
+
 
 
 ### 4. Every segment relies on promotions
@@ -116,8 +115,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Promo order share: Deal Seeker 89.8%, VIP 80.6%, At Risk 78.6%, New 77.7%, Growth 75.8%, Loyal 73.7%.
 - Even VIP and Loyal customers buy mostly on promotion, so cuts must be targeted, not blanket.
 
-![Promo order share by segment](<img width="535" height="263" alt="promo-share-by-segment" src="https://github.com/user-attachments/assets/b6e1026d-1735-4fe1-9984-132becef75f0" />
-)
+<img width="535" height="263" alt="promo-share-by-segment" src="https://github.com/user-attachments/assets/cebd634d-04f3-48ed-919d-2b59a5b94358" />
+
 
 ### 5. €8.9K/yr can be won back
 
