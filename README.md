@@ -6,14 +6,6 @@ The data comes from a [ZoomCharts Power BI Challenge, September 2026](https://zo
 
 The dataset follows the complete path from gross sales to contribution margin. It includes discounts, refunds, shipping revenue, product costs, outbound and return shipping costs, fulfillment costs, payment fees, allocated marketing costs, return processing costs, lost sales value, and return losses.
 
-## Data Schema
-
-<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
-
-## Power BI Dashboard
-
-<img width="1100" height="619" alt="Ecommerce_dashboard_small" src="https://github.com/user-attachments/assets/da0f1925-fff0-40ac-b5db-2532621f0b77" />
-
 
 ## Project Background
 
@@ -32,6 +24,10 @@ The dataset follows the complete path from gross sales to contribution margin. I
 | 4 | Which customer segments depend most on promotions? | Promotion | Promo order share by segment |
 | 5 | How much margin could we win back, and with which actions? | Promotion | Lost margin and win-back KPI cards, Annual Impact column |
 
+## Power BI Dashboard
+
+<img width="1100" height="619" alt="Ecommerce_dashboard_small" src="https://github.com/user-attachments/assets/da0f1925-fff0-40ac-b5db-2532621f0b77" />
+
 ## Dataset Description
 
 - **Source:** 1 Excel workbook with 11 sheets, including a 55-row data dictionary.
@@ -47,6 +43,10 @@ The dataset follows the complete path from gross sales to contribution margin. I
 - **Key fields:** date, product, customer, promotion, channel and fulfilment keys; quantities ordered, fulfilled and returned; list price, discount %, net sales, cost lines (product, shipping, fulfilment, payment, marketing, returns), contribution margin, and an `IsPromoted` flag.
 
 Full column list: [Data Catalog](data_catalog.md).
+
+## Data Schema
+
+<img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
 
 | Data-quality issue | What I found | How I handled it |
 |---|---|---|
