@@ -73,7 +73,8 @@ Full column list: [Data Catalog](data_catalog.md).
 - Contribution margin €85.6K (+104%): margin grew faster than sales.
 - AOV flat (+2%): growth came from more orders, not bigger baskets.
 
-![Business Performance KPI cards](<img width="997" height="119" alt="Screenshot 2026-12-12 at 21 34 34" src="https://github.com/user-attachments/assets/1f487216-527e-40b9-909b-4192c45f9032" />)
+![Business Performance KPI cards](<img width="1195" height="130" alt="business_performance" src="https://github.com/user-attachments/assets/3616bcfa-ad97-4a30-a974-0b54f570897b" />
+)
 
 
 ### 2. Growth was broad, led by Electronics
