@@ -10,6 +10,10 @@ The dataset follows the complete path from gross sales to contribution margin. I
 
 <img width="1344" height="1448" alt="data-model" src="https://github.com/user-attachments/assets/f99f26b1-ff67-4ba8-8d80-63f595188f29" />
 
+## Power BI Dashboard
+
+
+
 
 ## Project Background
 
